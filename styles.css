@@ -19,8 +19,26 @@ main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
 header.brand { display: flex; align-items: center; gap: 14px; margin-bottom: 40px; }
 header.brand img { width: 44px; height: auto; }
 header.brand a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 18px; }
-nav.lang { margin-left: auto; font-size: 14px; }
-nav.lang a { color: var(--ink3); }
+header.brand.bare { margin-bottom: 0; }
+nav.lang {
+  margin-left: auto;
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+nav.lang a {
+  min-width: 40px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  color: var(--ink3);
+  text-align: center;
+  text-decoration: none;
+}
+nav.lang a[aria-current="true"] { background: var(--card); color: var(--ink); }
+nav.lang a:hover { color: var(--ink); }
 h1 { color: var(--ink); font-size: 30px; line-height: 1.25; margin: 0 0 8px; }
 h2 { color: var(--ink); font-size: 19px; margin: 40px 0 8px; }
 .updated { color: var(--ink3); font-size: 14px; margin: 0 0 28px; }
