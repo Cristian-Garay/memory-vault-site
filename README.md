@@ -1,3 +1,3 @@
-# Memory Vault — sitio
+# Albumario — sitio
 
-Portada, política de privacidad y términos de uso de Memory Vault (GitHub Pages).
+Portada, política de privacidad y términos de uso de Albumario (GitHub Pages).
